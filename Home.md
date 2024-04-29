@@ -25,6 +25,7 @@
     - Potential competition for arable land with food and fodder production.
 
 **Solar Thermochemical Fuel Path Analysis**: (STL)
+[link](https://ecoinvent.org/database/)
 
 - High-temperature conversion of water and CO2 into syngas using ceria redox reactions.
 - Utilization of concentrated solar energy for achieving high temperatures needed for redox reactions.
