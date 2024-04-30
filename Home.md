@@ -1,5 +1,7 @@
 # Welcome to # 1. Introduction
 
+😃 sdf
+
 **Aviation’s Contribution to Global CO2 Emissions**:
 
 - Aviation accounted for approximately 2.8% of global CO2 emissions from fossil fuel use in 2022 (Graver et al., 2022).
